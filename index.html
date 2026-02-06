@@ -1,37 +1,123 @@
 <!DOCTYPE html>
 <html lang="pt-br">
+<head>
+<meta charset="utf-8">
+<title>PORTAL NOTÍCIAS v32.04</title>
+<link rel="stylesheet" href="style.css">
+</head>
 
-  <head>
-    <title>PinkPantheress FanClub!</title>
-    <meta charset="utf-8">
-    <link rel="stylesheet" href="style.css">
-  </head>
+<body>
 
-  <body>
-    <div class="conteudo">
-<h1> Bem vindo ao PinkPantheress FanClub!</h1>
-<audio controls loop>
-    <source src="PinkPantheress - Girl Like Me (Instrumental) (1).mp4" type="audio/mpeg">
-</audio>
-<h3> A <strong>MAIOR</strong> pagina da </strong>MELHOR</strong> diva da industria. </h3>
+<div id="bootScreen">Iniciando PORTAL NOTÍCIAS v32.04...</div>
 
-<p>Victoria Beverly Walker (Bath, 19 de abril de 2001), conhecida profissionalmente como PinkPantheress,<br>
- é uma cantora, compositora e produtora musical inglesa. Ela é conhecida por suas letras diarísticas<br>
-e pela mistura eclética de gêneros, incluindo pop alternativo, drum and bass e UK garage,<br>
-frequentemente utilizando samples de músicas das décadas de 1990 e 2000.<br>
-<br>
-Ela foi nomeada Produtora do Ano em 2024 pela Billboard Women in Music e recebeu cinco <br>
-indicações ao Brit Awards e duas ao Grammy Awards.
-</p></div>
-<img src="gif natal.gif" class="canto canto-top-left">
-<img src="gif natal.gif" class="canto canto-top-right">
-<img src="gif natal.gif" class="canto canto-bottom-left">
-<img src="gif natal.gif" class="canto canto-bottom-right">
+<div class="background"></div>
 
-<div class="conteudo">
-    <img src="GuiNgtiWQAAtqH1.jpg" class="imagem-centro">
+<header>
+<h1>PORTAL NOTÍCIAS</h1>
+</header>
+
+<nav>
+<a href="#">HOME</a>
+<a href="#">NOTÍCIAS</a>
+<a href="#">MÚSICA</a>
+<a href="#">DOWNLOADS</a>
+<a href="#">CHAT</a>
+</nav>
+
+<div class="ticker">
+<marquee>🔥 URGENTE: Portal atualizado • Brasil indicado ao BAFTA • Notícias 100% atualizadas • GIFs aprovados</marquee>
 </div>
 
-  </body>
+<main class="container">
 
+<section class="box noticia">
+
+<div class="urgente">URGENTE</div>
+
+<h2>Brasil marca presença em premiações internacionais</h2>
+
+<audio id="bgMusic" loop>
+<source src="PinkPantheress - Girl Like Me (Instrumental) (1).mp4" type="audio/mp4">
+</audio>
+
+<img src="7fa0e35cc59d55e266f693c85fa4b13a.jpg" class="foto-noticia">
+<div class="legenda">o homi</div>
+
+<p>Saudações!<br>
+Brasil marca presença em mais uma premiação! Além do filme estrelado por Wagner Moura, o documentário
+<em>Apocalipse nos Trópicos</em> também está indicado ao BAFTA deste ano.</p>
+
+<p>O filme dirigido por Kleber Mendonça Filho entrou oficialmente na corrida pelo “Oscar britânico”.</p>
+
+<p>A disputa não vai ser nada fácil, já que <em>O Agente Secreto</em> concorre com vários filmes estrangeiros.</p>
+
+<p>Além disso, o documentário <em>Apocalipse nos Trópicos</em> também foi nomeado na categoria Melhor Documentário.</p>
+
+<p>Para completar, o brasileiro Adolpho Veloso recebeu uma indicação pelo filme <em>Sonhos de Trem</em>.</p>
+
+</section>
+
+<aside class="box sidebar">
+
+<h3>✨ Últimas</h3>
+<p><span class="new">NEW</span> Brasil no BAFTA</p>
+<p><span class="new">NEW</span> Novo documentário indicado</p>
+<p><span class="new">NEW</span> Portal atualizado</p>
+
+<hr>
+
+<h3>📊 Visitantes</h3>
+<div class="contador">00012345</div>
+
+<hr>
+
+<h3>💬 CHAT AO VIVO</h3>
+<div class="chatbox">
+<p><b>leo_2002:</b> primeiro kkk</p>
+<p><b>ana_hotmail:</b> site top</p>
+<p><b>admin:</b> bem vindos 😎</p>
+</div>
+
+<hr>
+
+<button class="guestbook">📒 Assinar Guestbook</button>
+
+<hr>
+
+<button class="warez">📁 DOWNLOADS SECRETOS</button>
+
+</aside>
+
+</main>
+
+<footer>
+© 2003 O melhor portal de noticias da região norte - Melhor visualizado em 800x600 😎
+</footer>
+
+<audio autoplay loop>
+<source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3">
+</audio>
+
+<audio id="clickSound">
+<source src="https://www.myinstants.com/media/sounds/mouse-click.mp3">
+</audio>
+
+<script>
+document.addEventListener("click", () => {
+document.getElementById("bgMusic").play();
+document.getElementById("clickSound").play();
+},{once:true});
+
+window.onload = () => {
+setTimeout(() => {
+document.getElementById("bootScreen").style.display="none";
+},3000);
+};
+
+setTimeout(()=>{
+alert("⚠️ PARABÉNS! VOCÊ É O VISITANTE 1.000.000 !!!");
+},8000);
+</script>
+
+</body>
 </html>
